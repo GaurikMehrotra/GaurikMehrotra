@@ -1,25 +1,16 @@
 <div align="center">
 
-# GAURIK MEHROTRA
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:7303C0,100:EC38BC&height=220&section=header&text=GAURIK%20MEHROTRA&fontSize=46&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20ENGINEER%20%E2%80%A2%20BACKEND%20SYSTEMS%20%E2%80%A2%20AGENTIC%20AI%20%E2%80%A2%20DISTRIBUTED%20SYSTEMS&descAlignY=60&descSize=16&descColor=F5D0FF"/>
 
-### AI ENGINEER&nbsp;&nbsp;·&nbsp;&nbsp;BACKEND SYSTEMS&nbsp;&nbsp;·&nbsp;&nbsp;AGENTIC AI&nbsp;&nbsp;·&nbsp;&nbsp;DISTRIBUTED SYSTEMS
-
-Building intelligent systems. Engineering reliable infrastructure.
-
-<br/>
-
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+<a href="https://github.com/GaurikMehrotra">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2E97&center=true&vCenter=true&width=720&lines=Building+AI-powered+software+systems;Agentic+workflows+%2B+reliable+backend+architecture;Enterprise+AI+infrastructure+%2B+applied+ML"/>
+</a>
 
 </div>
 
 <br/>
 
-## 01 / ABOUT
+## ⟡ 01 — ABOUT
 
 I build AI-powered software systems with a focus on intelligent agents, reliable backend architectures, enterprise AI infrastructure, and applied machine learning.
 
@@ -34,72 +25,115 @@ My interests include complex engineering problems, scalable software, AI researc
 
 <br/>
 
-## 02 / TECHNICAL STACK
+## ⟡ 02 — TECH ARSENAL
 
 **Languages**
 
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C%2B%2B-0D1117?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/> <img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark" alt="Languages"/>
 
 **AI / Machine Learning**
 
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/> <img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/> <img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/> <img src="https://img.shields.io/badge/XGBoost-0D1117?style=for-the-badge&logoColor=white" alt="XGBoost"/> <img src="https://img.shields.io/badge/LightGBM-0D1117?style=for-the-badge&logoColor=white" alt="LightGBM"/> <img src="https://img.shields.io/badge/CatBoost-0D1117?style=for-the-badge&logoColor=white" alt="CatBoost"/> <img src="https://img.shields.io/badge/SHAP-0D1117?style=for-the-badge&logoColor=white" alt="SHAP"/>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="AI/ML"/>
 
-- Machine Learning, Deep Learning, and Model Explainability
-- Large Language Models, RAG, and AI Agents
-- Multi-Agent Systems and LLM Evaluation
+<img src="https://img.shields.io/badge/XGBoost-2D1B4E?style=for-the-badge&logoColor=white" alt="XGBoost"/> <img src="https://img.shields.io/badge/LightGBM-2D1B4E?style=for-the-badge&logoColor=white" alt="LightGBM"/> <img src="https://img.shields.io/badge/CatBoost-2D1B4E?style=for-the-badge&logoColor=white" alt="CatBoost"/> <img src="https://img.shields.io/badge/SHAP-2D1B4E?style=for-the-badge&logoColor=white" alt="SHAP"/> <img src="https://img.shields.io/badge/Hugging_Face-2D1B4E?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face"/>
+
+- Machine learning, deep learning, and model explainability
+- Large language models, RAG, and AI agents
+- Multi-agent systems and LLM evaluation
 
 **LLM Engineering**
 
-<img src="https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logoColor=white" alt="LangGraph"/> <img src="https://img.shields.io/badge/Pydantic_AI-0D1117?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic AI"/> <img src="https://img.shields.io/badge/Ollama-0D1117?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/LangGraph-FF2E97?style=for-the-badge&logoColor=white" alt="LangGraph"/> <img src="https://img.shields.io/badge/Pydantic_AI-FF2E97?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic AI"/> <img src="https://img.shields.io/badge/Ollama-FF2E97?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama"/>
 
-- Agentic Workflows and Tool Calling
-- Structured Outputs
-- RAG Pipelines and Retrieval Evaluation
+- Agentic workflows and tool calling
+- Structured outputs
+- RAG pipelines and retrieval evaluation
 
 **Backend**
 
-<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,react&theme=dark" alt="Backend"/>
 
-- REST APIs and Backend Architecture
+<img src="https://img.shields.io/badge/Express-00E5FF?style=for-the-badge&logo=express&logoColor=black" alt="Express"/>
+
+- REST APIs and backend architecture
 - TypeScript across the stack
 
 **Databases**
 
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=white" alt="Redis"/> <img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/Qdrant-0D1117?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant"/> <img src="https://img.shields.io/badge/MinIO-0D1117?style=for-the-badge&logoColor=white" alt="MinIO"/>
+<img src="https://skillicons.dev/icons?i=postgresql,redis,mongodb&theme=dark" alt="Databases"/>
 
-- Vector Databases, Database Design, and Data Modeling
+<img src="https://img.shields.io/badge/Qdrant-FDBB2D?style=for-the-badge&logo=qdrant&logoColor=black" alt="Qdrant"/> <img src="https://img.shields.io/badge/MinIO-FDBB2D?style=for-the-badge&logoColor=black" alt="MinIO"/>
+
+- Vector databases, database design, and data modeling
 
 **Cloud / Infrastructure**
 
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/> <img src="https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes"/> <img src="https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS"/> <img src="https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/> <img src="https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=white" alt="Linux"/> <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,linux,git,github,githubactions&theme=dark" alt="Cloud/Infra"/>
 
-- Containerization, Orchestration, and CI/CD
+- Containerization, orchestration, and CI/CD
 
 **Observability**
 
-<img src="https://img.shields.io/badge/Prometheus-0D1117?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus"/> <img src="https://img.shields.io/badge/Grafana-0D1117?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana"/> <img src="https://img.shields.io/badge/OpenTelemetry-0D1117?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/> <img src="https://img.shields.io/badge/Loki-0D1117?style=for-the-badge&logoColor=white" alt="Loki"/> <img src="https://img.shields.io/badge/Tempo-0D1117?style=for-the-badge&logoColor=white" alt="Tempo"/> <img src="https://img.shields.io/badge/Alertmanager-0D1117?style=for-the-badge&logoColor=white" alt="Alertmanager"/>
+<img src="https://skillicons.dev/icons?i=grafana,prometheus&theme=dark" alt="Observability"/>
 
-- Distributed Tracing, Incident Management, and Reliability Engineering
+<img src="https://img.shields.io/badge/OpenTelemetry-7303C0?style=for-the-badge&logo=opentelemetry&logoColor=white" alt="OpenTelemetry"/> <img src="https://img.shields.io/badge/Loki-7303C0?style=for-the-badge&logoColor=white" alt="Loki"/> <img src="https://img.shields.io/badge/Tempo-7303C0?style=for-the-badge&logoColor=white" alt="Tempo"/> <img src="https://img.shields.io/badge/Alertmanager-7303C0?style=for-the-badge&logoColor=white" alt="Alertmanager"/>
+
+- Distributed tracing, incident management, and reliability engineering
 
 <br/>
 
-## 03 / SELECTED PROJECTS
+## ⟡ 03 — SELECTED PROJECTS
 
-**01 — [NEXUS](https://github.com/GaurikMehrotra/NEXUS)**
-Permission-Aware Enterprise Knowledge Platform — secure document ingestion, hybrid retrieval, permission-aware search, provenance, and evidence-grounded AI responses.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**02 — [SRE-INTELLIGENCE](https://github.com/GaurikMehrotra/SRE-INTELLIGENCE)**
-AI-Powered SRE & Incident Response Platform — AI-assisted incident detection, alert correlation, root-cause investigation, and observability-driven incident response.
+### 01 — NEXUS
+**Permission-Aware Enterprise Knowledge Platform**
 
-**03 — [ENTERPRISE-INTEGRATION-DATA-MIGRATION-PLATFORM](https://github.com/GaurikMehrotra/ENTERPRISE-INTEGRATION-DATA-MIGRATION-PLATFORM)**
+Secure document ingestion, hybrid retrieval, permission-aware search, provenance, and evidence-grounded AI responses.
+
+<a href="https://github.com/GaurikMehrotra/NEXUS"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-FF2E97?style=for-the-badge&logoColor=white" alt="View Repository"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 02 — SRE-INTELLIGENCE
+**AI-Powered SRE & Incident Response Platform**
+
+AI-assisted incident detection, alert correlation, root-cause investigation, and observability-driven incident response.
+
+<a href="https://github.com/GaurikMehrotra/SRE-INTELLIGENCE"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-7303C0?style=for-the-badge&logoColor=white" alt="View Repository"/></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 03 — ENTERPRISE INTEGRATION
+**Enterprise Integration & Data Migration Platform**
+
 Enterprise data integration, migration workflows, and backend system interoperability.
 
-**04 — [Invoice-to-Payment-Operations-Agent](https://github.com/GaurikMehrotra/Invoice-to-Payment-Operations-Agent)**
+<a href="https://github.com/GaurikMehrotra/ENTERPRISE-INTEGRATION-DATA-MIGRATION-PLATFORM"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-00E5FF?style=for-the-badge&logoColor=black" alt="View Repository"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+### 04 — INVOICE AUTOMATION
+**Invoice-to-Payment Operations Agent**
+
 Invoice processing, financial workflow orchestration, and human-supervised operations.
+
+<a href="https://github.com/GaurikMehrotra/Invoice-to-Payment-Operations-Agent"><img src="https://img.shields.io/badge/VIEW_REPOSITORY-FDBB2D?style=for-the-badge&logoColor=black" alt="View Repository"/></a>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-## 04 / RESEARCH INTERESTS
+## ⟡ 04 — RESEARCH FOCUS
 
 - Multi-Agent System Reliability
 - Evidence-Grounded AI
@@ -110,7 +144,7 @@ Invoice processing, financial workflow orchestration, and human-supervised opera
 
 <br/>
 
-## 05 / ENGINEERING PRINCIPLES
+## ⟡ 05 — ENGINEERING CREED
 
 | Principle | Philosophy |
 |:--|:--|
@@ -124,8 +158,8 @@ Invoice processing, financial workflow orchestration, and human-supervised opera
 
 <div align="center">
 
-**BUILDING INTELLIGENT SYSTEMS. ENGINEERING WITH PURPOSE.**
+<a href="https://github.com/GaurikMehrotra"><img src="https://img.shields.io/badge/github.com/GaurikMehrotra-0F0C29?style=for-the-badge&logo=github&logoColor=FF2E97" alt="GitHub"/></a>
 
-[github.com/GaurikMehrotra](https://github.com/GaurikMehrotra)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC38BC,50:7303C0,100:0F0C29&height=120&section=footer&animation=fadeIn"/>
 
 </div>
